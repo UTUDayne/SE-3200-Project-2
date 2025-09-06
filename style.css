@@ -1,0 +1,60 @@
+body{
+    background-color: wheat;
+    text-align: center;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    text-align: center;
+    font-size: xx-large;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.intro{
+    background-color: coral;
+    text-align: center;
+    margin: auto;
+    width: 60%;
+    padding: 10px 0px 5px 0px;
+    font-size: larger;
+}
+
+.random_box {
+    text-align: center;
+    margin: auto;
+}
+
+.random_box header{
+    margin-bottom: 15px;
+}
+
+ul{
+    background-color: aliceblue;
+    list-style: none;
+    width: 60%;
+    margin: auto;
+    padding: 0px;
+    padding-top: 10px;
+    margin-bottom: 15px;
+}
+
+ul li{
+    margin: auto;
+    border-radius: 5px;
+    border-color: coral;
+    border-width: 2px;
+    padding: 5px 0px;
+    display: block;
+}
+
+#division {
+    background-color: grey;
+    color: white;
+    text-align: center;
+    width: 60%;
+    padding: 10px, 250px;
+    margin: auto;
+}
+
